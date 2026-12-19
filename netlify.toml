@@ -2,5 +2,5 @@
   publish = "."
 
 [functions]
-  directory = "functions"
+  directory = "Functions"
   node_bundler = "esbuild"
